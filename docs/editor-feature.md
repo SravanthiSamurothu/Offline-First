@@ -1,6 +1,7 @@
-# Note Editor
+# Note Editor - Updated Version
 
 ## Features
-- Create a new note
-- Edit an existing note
-- Save a note
+- Create notes
+- Edit notes
+- Delete notes
+- Save notes automatically
