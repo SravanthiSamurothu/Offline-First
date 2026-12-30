@@ -1,6 +1,7 @@
-# Note Editor
+# Note Editor - Developer 3 Version
 
 ## Features
-- Create a new note
-- Edit an existing note
-- Save a note
+- Create notes
+- Edit notes
+- Save notes automatically
+- Support offline editing
